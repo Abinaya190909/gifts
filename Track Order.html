@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heartfelt Hues</title>
+  <link rel="stylesheet" href="track order.CSS">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  
+</head>
+<body>
+    <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="1.png" alt="logo" style="width: 40px; margin-right: 10px;"> 
+        <span class="brand-text">Heartfelt Hues</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse justify-content-end align-items-center">
+        <ul class="navbar-nav me-3">
+          <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+          
+        </ul>
+        
+        <i class="bi bi-person fs-5 me-2"></i></a>
+        <i class="bi bi-bag fs-5"></i></a>
+      </div>
+    </div>
+  </nav>
+  <div class="container py-5">
+  <div class="row">
+    <!-- Sidebar -->
+    <div class="col-md-3">
+      <h4 class="fw-bold mb-4">Account</h4>
+      <div class="d-flex flex-column">
+        <a href="account.html"><button class="btn btn-light sidebar-button"></button></a>
+        <a href="Wishlist.html"><button class="btn btn-light sidebar-button">Wishlist</button></a>
+        <a href="track order.html"><button class="btn sidebar-button active">Track Order</button></a>
+        <a href="Terms&Condition.html"><button class="btn btn-light sidebar-button">Terms&Conditions</button></a>
+        <a href="Privacy Policy.html"><button class="btn btn-light sidebar-button">Privacy Policy</button></a>
+        <button class="btn btn-light sidebar-button">Manage Account</button></a>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="col-md-9">
+      <div class="order-info mb-4">
+        <p>Order No : <strong>567843</strong></p>
+        <div class="row mb-2">
+          <div class="col-md-2 order-label">Address</div>
+          <div class="col-md-6">65A, Ashok Nagar, Madurai.</div>
+        </div>
+        <div class="row">
+          <div class="col-md-2 order-label">Mobile no</div>
+          <div class="col-md-6">9087654321</div>
+        </div>
+      </div>
+
+      <!-- Step Progress -->
+      <div class="stepper">
+        <!-- Progress background line -->
+        <div class="progress-line"></div>
+        <!-- Dotted pink progress line -->
+        <div class="dotted-line"></div>
+        <!-- Filled pink progress line -->
+        <div class="progress-fill"></div>
+
+        <!-- Steps -->
+        <div class="step completed">
+          <div class="circle"></div>
+          <div class="step-label">Order placed</div>
+        </div>
+        <div class="step completed">
+          <div class="circle"></div>
+          <div class="step-label">Preparing<br>Shipment</div>
+        </div>
+        <div class="step completed">
+          <div class="circle"></div>
+          <div class="step-label">Shipped</div>
+        </div>
+        <div class="step">
+          <div class="circle"></div>
+          <div class="step-label">Delivered</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container-fluid tracking-section">
+    <div class="row align-items-start justify-content-between">
+      <div class="col-md-6 tracking-info">
+        <p>Tracking Id : <strong>52147896324</strong></p>
+        <p>Delivery method : <strong>Ground Parcel</strong></p>
+      </div>
+      <div class="col-md-3 text-end homepage-link">
+        Go to <a href="#">Homepage</a>
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="footer-section text-white">
+    <div class="container py-5">
+
+      <!-- Top Info: Fast Shipping & Easy Return -->
+      <div class="row text-center mb-4">
+        <div class="col-md-6 mb-3 mb-md-0 d-flex align-items-center justify-content-center">
+          <i class="bi bi-truck fs-1 me-3"></i>
+          <div>
+            <h6 class="fw-bold mb-1">Fast Shipping</h6>
+            <p class="mb-0">Fast shipping on all orders</p>
+          </div>
+        </div>
+        <div class="col-md-6 d-flex align-items-center justify-content-center">
+          <i class="bi bi-arrow-counterclockwise fs-1 me-3"></i>
+          <div>
+            <h6 class="fw-bold mb-1">Easy Return</h6>
+            <p class="mb-0">We will arrange pickup if the product is defected or damaged</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-white opacity-50"/>
+
+      <!-- Footer Links -->
+      <div class="row text-start mt-4">
+        <!-- Subscribe -->
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold">Subscribe</h6>
+          <p>Stay connected with our newest arrival</p>
+          <input type="email" class="form-control bg-transparent border-bottom text-white rounded-0 mb-3" placeholder="Email">
+          <button class="btn btn-light px-4 fw-bold rounded-pill shadow-sm">Subscribe</button>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+            <li><a href="#" class="footer-link">Track My Order</a></li>
+            <li><a href="#" class="footer-link">Manage Account</a></li>
+          </ul>
+        </div>
+
+        <!-- Links -->
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold">Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Home</a></li>
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">FAQ</a></li>
+            <li><a href="#" class="footer-link">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold">Categories</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Birthday</a></li>
+            <li><a href="#" class="footer-link">Anniversary</a></li>
+            <li><a href="#" class="footer-link">Wedding</a></li>
+            <li><a href="#" class="footer-link">Home & Living</a></li>
+            <li><a href="#" class="footer-link">Corporate</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Social -->
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold">Contact</h6>
+          <p><i class="bi bi-telephone-fill me-2"></i>9087654321</p>
+          <p><i class="bi bi-envelope-fill me-2"></i>hi@hearty.com</p>
+          <h6 class="fw-bold mt-3">Follow us</h6>
+          <div class="d-flex gap-3">
+            <a href="#"><i class="bi bi-facebook fs-4 text-white"></i></a>
+            <a href="#"><i class="bi bi-twitter fs-4 text-white"></i></a>
+            <a href="#"><i class="bi bi-instagram fs-4 text-white"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center mt-4">
+        <p class="mb-0 small">Copyrights © 2014 Heartfelt Hues. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  </body>
+  </html>

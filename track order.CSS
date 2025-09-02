@@ -1,0 +1,182 @@
+ body {
+      font-family: 'Poppins', sans-serif;
+    }
+    /* Brand Logo and Text */
+    .navbar-brand {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #e91e63 !important;
+      text-shadow: 1px 1px 2px #aaa;
+    }
+    .navbar-brand img {
+      width: 45px;
+      margin-right: 10px;
+    }
+    /* Navbar Links */
+    .navbar-nav .nav-link {
+      font-size: 1rem;
+      color: #333;
+      margin-right: 15px;
+      font-weight: 500;
+    }
+    .navbar-nav .nav-link.active {
+      color: #c2185b !important;
+      font-weight: bold;
+    }
+    /* Login Button */
+    .btn-login {
+      background: #e91e63;
+      color: #fff;
+      border-radius: 20px;
+      padding: 5px 20px;
+      font-weight: 500;
+    }
+    .btn-login:hover {
+      background: #d81b60;
+      color: #fff;
+    }
+    /* Icons */
+    .icon-btn {
+      font-size: 1.3rem;
+      margin-left: 15px;
+      color: #333;
+      cursor: pointer;
+    }
+    .icon-btn:hover {
+      color: #e91e63;
+    }
+     /* Sidebar Buttons */
+    .sidebar-button {
+      width: 200px;
+      margin-bottom: 12px;
+      font-weight: 500;
+      border-radius: 10px;
+      font-size: 16px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .sidebar-button.active {
+      background-color: #ff33aa;
+      color: white;
+    }
+
+    /* Order Details */
+    .order-info p {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .order-label {
+      font-weight: 500;
+      font-size: 16px;
+    }
+
+    /* Progress Bar */
+    .stepper {
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+      margin-top: 60px;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .step {
+      text-align: center;
+      flex: 1;
+      position: relative;
+    }
+
+    .step .circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: #ccc;
+      margin: 0 auto 10px;
+      z-index: 2;
+    }
+
+    .step.completed .circle {
+      background-color: #ff33aa;
+    }
+
+    .step .step-label {
+      font-weight: 500;
+    }
+
+    .progress-line {
+      position: absolute;
+      top: 10px;
+      left: 0;
+      height: 4px;
+      width: 100%;
+      background: #ccc;
+      z-index: 1;
+    }
+
+    .progress-fill {
+      position: absolute;
+      top: 10px;
+      left: 0;
+      height: 4px;
+      width: 66.6%; /* 3 of 4 steps complete */
+      background: linear-gradient(to right, #ff33aa 33%, #ff33aa 33%, #ff33aa 66%);
+      z-index: 2;
+    }
+
+    .dotted-line {
+      position: absolute;
+      top: 10px;
+      left: 33.3%;
+      width: 33.3%;
+      height: 4px;
+      border-top: 4px dotted #ff33aa;
+      z-index: 3;
+    }
+.tracking-section {
+      padding: 40px 60px;
+    }
+
+    .tracking-info {
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .homepage-link {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .homepage-link a {
+      color: #ff33aa;
+      text-decoration: none;
+    }
+
+    .homepage-link a:hover {
+      text-decoration: underline;
+    }
+    .footer-section {
+  background-color: #f733b1;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+input::placeholder {
+  color: white;
+  opacity: 0.8;
+}
+
+input.form-control {
+  color: white;
+}

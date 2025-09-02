@@ -1,0 +1,145 @@
+body {
+      background-color: #fef0f7;
+    }
+
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      font-family: 'Brush Script MT', cursive;
+      font-size: 2rem;
+      color: #e91e63;
+      text-shadow: 1px 1px 2px black;
+    }
+
+    .navbar-brand img {
+      width: 50px;
+      margin-right: 10px;
+    }
+
+    .nav-link {
+      color: black !important;
+      font-size: 1.2rem;
+      margin: 0 10px;
+    }
+
+    .btn-login {
+      background-color: #ff2eb8;
+      color: white;
+      font-weight: bold;
+      border-radius: 15px;
+      padding: 5px 30px;
+    }
+
+    .icon-btn {
+      font-size: 1.5rem;
+      color: #000;
+      margin-left: 20px;
+    }
+    .account-container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-custom {
+      background-color: white;
+      color: black;
+      border-radius: 12px;
+      box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.1);
+      width: 200px;
+      font-weight: 500;
+    }
+
+    .btn-custom:hover {
+      background-color: #f0f0f0;
+    }
+
+    .account-title {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .info-icon {
+      font-size: 1.2rem;
+      margin-right: 10px;
+    }
+
+    .info-item {
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+    }
+    .footer {
+      background-color: #ef2eb3;
+      color: white;
+      padding-top: 40px;
+      padding-bottom: 20px;
+    }
+
+    .footer hr {
+      border-top: 1px solid rgba(255, 255, 255, 0.4);
+      margin: 2rem 0;
+    }
+
+    .footer h6 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .footer a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .subscribe-input {
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid white;
+      color: white;
+      margin-bottom: 10px;
+      width: 100%;
+      padding: 5px 0;
+    }
+
+    .subscribe-input::placeholder {
+      color: #fce4ec;
+    }
+
+    .subscribe-btn {
+      background-color: #fdfdfd;
+      color: black;
+      font-weight: 600;
+      border: none;
+      padding: 8px 25px;
+      border-radius: 12px;
+      box-shadow: 2px 4px 5px rgba(0,0,0,0.2);
+    }
+
+    .social-icons i {
+      font-size: 1.5rem;
+      margin-right: 10px;
+      color: white;
+    }
+
+    .top-feature i {
+      font-size: 2rem;
+      margin-right: 10px;
+    }
+
+    .top-feature {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 40px;
+      font-weight: bold;
+    }

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="mycart.CSS">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="1.png" alt="logo" style="width: 40px; margin-right: 10px;">
+        <span class="brand-text">Heartfelt Hues</span>
+      </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end">
+        <ul class="navbar-nav me-3">
+          <li class="nav-item">
+            <a class="nav-link" href="home.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active about-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+        <a href="login.html"><button class="btn login-btn">Login</button></a>
+        <a href="account.html"><i class="bi bi-person ms-3"></i></a>
+        <i class="bi bi-bag ms-3"></i>
+      </div>
+  </nav>
+
+  <div class="container cart-container">
+  <h3 class="fw-bold">My cart</h3>
+
+  <div class="row fw-bold border-bottom py-2">
+    <div class="col-md-6">Product</div>
+    <div class="col-md-2 text-center">Sub Total</div>
+    <div class="col-md-2 text-center">Qty</div>
+    <div class="col-md-2 text-center">Remove</div>
+  </div>
+
+  <!-- Cart Item 1 -->
+  <div class="row cart-item align-items-center">
+    <div class="col-md-6 d-flex">
+      <img src="11.webp" alt="Product Image" class="cart-img me-3">
+      <div>
+        <div class="fw-semibold">Personalized bouquet with cake</div>
+        <div class="rating">4.8 ★</div>
+        <div class="fw-bold mt-2">Rs.1050</div>
+        <button class="btn btn-buy mt-2 px-4 py-1">Buy Now</button>
+      </div>
+    </div>
+    <div class="col-md-2 fw-bold text-center">Rs.1050</div>
+    <div class="col-md-2 d-flex justify-content-center">
+      <div class="qty-box">
+        1
+        <div class="d-flex flex-column ms-2">
+          <button class="icon-btn">+</button>
+          <button class="icon-btn">−</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-2 text-center">
+      <span class="trash-icon">🗑️</span>
+    </div>
+  </div>
+
+  <!-- Cart Item 2 -->
+  <div class="row cart-item align-items-center">
+    <div class="col-md-6 d-flex">
+      <img src="20.webp" alt="Product Image" class="cart-img me-3">
+      <div>
+        <div class="fw-semibold">Personalized Wooden frame</div>
+        <div class="rating">4.8 ★</div>
+        <div class="fw-bold mt-2">Rs.3280</div>
+        <button class="btn btn-buy mt-2 px-4 py-1">Buy Now</button>
+      </div>
+    </div>
+    <div class="col-md-2 fw-bold text-center">Rs.6560</div>
+    <div class="col-md-2 d-flex justify-content-center">
+      <div class="qty-box">
+        2
+        <div class="d-flex flex-column ms-2">
+          <button class="icon-btn">+</button>
+          <button class="icon-btn">−</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-2 text-center">
+      <span class="trash-icon">🗑️</span>
+    </div>
+  </div>
+</div>
+<!-- Grand Total and Buttons -->
+<div class="container my-4">
+  <div class="row justify-content-end align-items-center">
+    <div class="col-md-4 text-end">
+      <h5 class="fw-bold">Grand Total</h5>
+    </div>
+    <div class="col-md-2 text-start">
+      <h5 class="text-center fw-bold">Rs. 7610.00</h5>
+    </div>
+  </div>
+
+  <div class="row justify-content-end mt-3">
+    <div class="col-md-2 text-end">
+      <button class="text-center btn btn-update w-100">Update Cart</button>
+    </div>
+    <div class="col-md-2 text-start">
+      <button class="text-center btn btn-checkout w-100">Check Out</button>
+    </div>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer class="footer-section text-white">
+    <div class="container py-5">
+
+      <!-- Top Info: Fast Shipping & Easy Return -->
+      <div class="row text-center mb-4">
+        <div class="col-md-6 mb-3 mb-md-0 d-flex align-items-center justify-content-center">
+          <i class="bi bi-truck fs-1 me-3"></i>
+          <div>
+            <h6 class="fw-bold mb-1">Fast Shipping</h6>
+            <p class="mb-0">Fast shipping on all orders</p>
+          </div>
+        </div>
+        <div class="col-md-6 d-flex align-items-center justify-content-center">
+          <i class="bi bi-arrow-counterclockwise fs-1 me-3"></i>
+          <div>
+            <h6 class="fw-bold mb-1">Easy Return</h6>
+            <p class="mb-0">We will arrange pickup if the product is defected or damaged</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-white opacity-50" />
+      <!-- Footer Links -->
+      <div class="row text-start mt-4">
+
+        <!-- Subscribe -->
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold">Subscribe</h6>
+          <p>Stay connected with our newest arrival</p>
+          <input type="email" class="form-control bg-transparent border-bottom text-white rounded-0 mb-3"
+            placeholder="Email">
+          <button class="btn btn-light px-4 fw-bold rounded-pill shadow-sm">Subscribe</button>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+            <li><a href="#" class="footer-link">Track My Order</a></li>
+            <li><a href="#" class="footer-link">Manage Account</a></li>
+          </ul>
+        </div>
+
+        <!-- Links -->
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold">Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Home</a></li>
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">FAQ</a></li>
+            <li><a href="#" class="footer-link">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold">Categories</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="footer-link">Birthday</a></li>
+            <li><a href="#" class="footer-link">Anniversary</a></li>
+            <li><a href="#" class="footer-link">Wedding</a></li>
+            <li><a href="#" class="footer-link">Home & Living</a></li>
+            <li><a href="#" class="footer-link">Corporate</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Social -->
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold">Contact</h6>
+          <p><i class="bi bi-telephone-fill me-2"></i>9087654321</p>
+          <p><i class="bi bi-envelope-fill me-2"></i>hi@hearty.com</p>
+          <h6 class="fw-bold mt-3">Follow us</h6>
+          <div class="d-flex gap-3">
+            <a href="#"><i class="bi bi-facebook fs-4 text-white"></i></a>
+            <a href="#"><i class="bi bi-twitter fs-4 text-white"></i></a>
+            <a href="#"><i class="bi bi-instagram fs-4 text-white"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center mt-4">
+        <p class="mb-0 small">Copyrights © 2014 Heartfelt Hues. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

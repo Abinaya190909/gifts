@@ -1,0 +1,149 @@
+body {
+  background-color: #fceffc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.pink-bg {
+  background-color: #fff0f8 !important;
+}
+
+.brand-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff3399;
+  font-family: 'Cursive', sans-serif;
+}
+
+.nav-link {
+  color: black !important;
+  font-weight: 500;
+}
+.contact-link {
+  color: #ff66cc !important;
+}
+
+.login-btn {
+  background-color: #ff33aa;
+  color: white;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 6px 20px;
+  border: none;
+}
+.account-section {
+      padding: 50px;
+    }
+
+    .account-buttons .btn {
+      width: 200px;
+      margin-bottom: 15px;
+      font-size: 18px;
+      font-weight: 500;
+      box-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .account-info {
+      font-size: 20px;
+    }
+    .account-info bi{
+     margin-right: 110px;
+    }
+
+    .account-info i {
+      margin-right: 110px;
+    }
+
+    .account-title {
+      font-weight: bold;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+    .footer-section {
+  background-color: #f733b1;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+input::placeholder {
+  color: white;
+  opacity: 0.8;
+}
+
+input.form-control {
+  color: white;
+}
+.product-card {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      padding: 15px;
+      margin-bottom: 30px;
+    }
+
+    .product-image {
+      border-radius: 12px;
+      overflow: hidden;
+      height: 180px;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .product-title {
+      font-weight: 600;
+      font-size: 18px;
+      margin-top: 15px;
+    }
+
+    .product-price {
+      font-weight: 700;
+      font-size: 24px;
+    }
+
+    .rating {
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .rating .bi-star-fill {
+      color: #ffc107;
+    }
+
+    .info-text {
+      font-size: 14px;
+      color: #ff66b2;
+      margin-bottom: 5px;
+    }
+
+    .btn-view {
+      background-color: #ff33aa;
+      color: #fff;
+      font-weight: bold;
+      font-size: 16px;
+      border-radius: 10px;
+      box-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .wishlist-icon {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 24px;
+      color: #000;
+      background: #fff;
+      border-radius: 50%;
+      padding: 5px;
+    }
+
+    .card-container {
+      position: relative;
+    }

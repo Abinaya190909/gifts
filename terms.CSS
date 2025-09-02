@@ -1,0 +1,104 @@
+ body {
+      font-family: 'Poppins', sans-serif;
+    }
+    /* Brand Logo and Text */
+    .navbar-brand {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #e91e63 !important;
+      text-shadow: 1px 1px 2px #aaa;
+    }
+    .navbar-brand img {
+      width: 45px;
+      margin-right: 10px;
+    }
+    /* Navbar Links */
+    .navbar-nav .nav-link {
+      font-size: 1rem;
+      color: #333;
+      margin-right: 15px;
+      font-weight: 500;
+    }
+    .navbar-nav .nav-link.active {
+      color: #c2185b !important;
+      font-weight: bold;
+    }
+    /* Login Button */
+    .btn-login {
+      background: #e91e63;
+      color: #fff;
+      border-radius: 20px;
+      padding: 5px 20px;
+      font-weight: 500;
+    }
+    .btn-login:hover {
+      background: #d81b60;
+      color: #fff;
+    }
+    /* Icons */
+    .icon-btn {
+      font-size: 1.3rem;
+      margin-left: 15px;
+      color: #333;
+      cursor: pointer;
+    }
+    .icon-btn:hover {
+      color: #e91e63;
+    }
+     body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .terms-container {
+      padding: 60px 80px;
+      color: #000;
+    }
+
+    .terms-title {
+      text-align: center;
+      font-weight: 700;
+      margin-bottom: 40px;
+    }
+
+    .terms-subtitle {
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .terms-text {
+      font-size: 17px;
+      line-height: 1.7;
+      text-align: justify;
+    }
+    /* FAQ */
+    .faq h2{color:var(--pink2)}
+    .accordion-button{background:#ffe6f3}
+    .accordion-button:focus{box-shadow:none}
+    .accordion-body{border-left:3px solid var(--pink2); background:#fff}
+
+   .footer-section {
+  background-color: #f733b1;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+input::placeholder {
+  color: white;
+  opacity: 0.8;
+}
+
+input.form-control {
+  color: white;
+}
+.navbar-expand-lg{
+  background-color: #f733b1;
+}

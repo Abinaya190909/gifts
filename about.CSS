@@ -1,0 +1,234 @@
+
+    .about-section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .about-text {
+      max-width: 800px;
+      margin: 0 auto 40px;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #333;
+    }
+    .image-container {
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .image-container img {
+      width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    @media (min-width: 768px) {
+      .about-layout {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 40px;
+      }
+      .about-text {
+        text-align: left;
+      }
+      .image-container {
+        align-items: flex-start;
+      }
+    }
+    
+    body {
+  background-color: #fceffc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.pink-bg {
+  background-color: #fff0f8 !important;
+}
+
+.brand-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff3399;
+  font-family: 'Cursive', sans-serif;
+}
+
+.nav-link {
+  color: black !important;
+  font-weight: 500;
+}
+.contact-link {
+  color: #ff66cc !important;
+}
+
+.login-btn {
+  background-color: #ff33aa;
+  color: white;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 6px 20px;
+  border: none;
+}
+
+.contact-text {
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+.text-pink {
+  color: #f733b1;
+}
+
+.btn-pink {
+  background-color: #f733b1;
+  color: white;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #e622a3;
+}
+
+.contact-section .form-control::placeholder,
+.contact-section textarea::placeholder {
+  color: #999;
+}
+     
+     .vision-section {
+      background-color: #f7a8d8;
+      padding: 60px 20px;
+      color: #000;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .vision-text {
+      max-width: 500px;
+      font-size: 20px;
+    }
+
+    .vision-text h5 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .vision-images {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .vision-img {
+      max-width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+    }
+
+    .flower-icon {
+      position: absolute;
+      top: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 40px;
+      background-image: url('pink.jpg');
+    }
+
+    @media (min-width: 768px) {
+      .vision-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .vision-images {
+        margin-top: 0;
+      }
+    }
+    /* FAQ */
+    .faq h2{color:var(--pink2)}
+    .accordion-button{background:#ffe6f3}
+    .accordion-button:focus{box-shadow:none}
+    .accordion-body{border-left:3px solid var(--pink2); background:#fff}
+
+   .footer-section {
+  background-color: #f733b1;
+}
+
+.footer-link {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+input::placeholder {
+  color: white;
+  opacity: 0.8;
+}
+
+input.form-control {
+  color: white;
+}
+
+
+.pink-bg {
+  background-color: #f457ab !important;
+}
+
+.brand-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff3399;
+  font-family: 'Cursive', sans-serif;
+}
+
+.nav-link {
+  color: black !important;
+  font-weight: 500;
+}
+.contact-link {
+  color: #ff66cc !important;
+}
+
+.login-btn {
+  background-color: #ff33aa;
+  color: white;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 6px 20px;
+  border: none;
+}
+
+.contact-text {
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+
+.text-pink {
+  color: #f733b1;
+}
+
+.btn-pink {
+  background-color: #f733b1;
+  color: white;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #e622a3;
+}
+.navbar-expand-lg{
+  background-color: #feb3db;
+}
+.about-section container{
+  background-color: #fe84cd;
+}
